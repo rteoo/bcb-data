@@ -34,7 +34,7 @@ jobs:
         with:
           name: python-package-distributions
           path: dist/
-          retention-days: 7
+          retention-days: 30
 
   publish:
     name: Publish to TestPyPI
